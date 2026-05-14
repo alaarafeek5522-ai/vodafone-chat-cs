@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 import 'package:vodafone_chat_cs/theme/app_theme.dart';
 import 'package:vodafone_chat_cs/providers/auth_provider.dart';
 import 'package:vodafone_chat_cs/screens/chat_screen.dart';
-import 'package:vodafone_chat_cs/screens/user_profile_screen.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 
 class LoginScreen extends StatefulWidget {
